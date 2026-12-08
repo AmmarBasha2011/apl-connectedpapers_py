@@ -1,0 +1,20 @@
+{
+  "name": "connectedpapers_py",
+  "package": "connectedpapers-py",
+  "version": "1.0.0",
+  "title": "مكتبة connectedpapers_py — مكتبة connectedpapers للغة APL للغة APL",
+  "description": "مكتبة connectedpapers للغة APL. كلمات عربية للغة APL تلف حزمة connectedpapers.",
+  "entry": "connectedpapers_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "connectedpapers-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "connectedpapers_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-connectedpapers_py"
+}
